@@ -1,0 +1,13 @@
+h2{
+    font-family: Arial,  sans-serif;
+    margin: 20px; 
+}
+h2::before{
+    content : "";
+    background-color : rgb(119, 16, 214);
+    display : inline-block;
+    width : 20px;   
+    height : 20px;
+    margin-right : 10px;
+    vertical-align: middle;
+}

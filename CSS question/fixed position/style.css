@@ -1,0 +1,21 @@
+
+.container {
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background: rgb(135, 30, 196);
+  color: white;
+  padding: 10px;
+  text-align: center;
+}
+body {
+  margin: 0;
+}
+.content {
+  margin-top: 80px;
+  padding: 20px;
+}
+.spacer {
+  height: 150vh;
+}
